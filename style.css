@@ -297,20 +297,30 @@ body.contact-active .ambient-glow { opacity: 0.18; }
 .rl-wrap {
   display: block;
   overflow: hidden;
-  line-height: 1.15;
-  padding: 0.22em 0 0.14em;
-  margin: -0.22em 0 -0.10em;
+  line-height: 1.02;
 }
 
 .rl {
   display: block;
-  line-height: 1.15;
+  line-height: 0.95;
   opacity: 0;
   transform: translateY(112%) skewY(2.5deg);
   will-change: transform, opacity;
   transition:
     transform 0.42s var(--ease-exit) 0s,
     opacity   0.32s ease 0s;
+}
+
+/* Extra clip clearance only where uppercase Vietnamese diacritics appear */
+.section-heading .rl-wrap,
+.contact-cta .rl-wrap {
+  line-height: 1.15;
+  padding: 0.22em 0 0.14em;
+  margin: -0.22em 0 -0.10em;
+}
+.section-heading .rl,
+.contact-cta .rl {
+  line-height: 1.15;
 }
 
 .scene.past .rl {
@@ -409,14 +419,14 @@ body.contact-active .ambient-glow { opacity: 0.18; }
 
 .hero-headline {
   font-family: var(--display);
-  font-size: clamp(4.5rem, 13vw, 11rem);
+  font-size: clamp(4rem, min(11.5vw, 18vh), 10rem);
   font-weight: 900;
-  line-height: 0.9;
+  line-height: 0.88;
   letter-spacing: -0.01em;
-  margin-bottom: 2.5rem;
+  margin-bottom: clamp(1.2rem, 3vh, 2.2rem);
   user-select: none;
 }
-.hero-headline .rl-wrap { margin-bottom: 0.06em; }
+.hero-headline .rl-wrap { margin-bottom: 0.04em; }
 
 .hero-sub {
   display: flex; align-items: flex-end;
