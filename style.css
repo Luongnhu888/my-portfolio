@@ -752,7 +752,8 @@ body.contact-active .scene-counter { color: #555; }
     padding: 0.25rem 0;
   }
   .about-split::-webkit-scrollbar { display: none; }
-  .about-img-stage { width: clamp(96px, 16vh, 138px); height: clamp(96px, 16vh, 138px); margin: 0 auto; }
+  .about-left-art { padding: 0; }
+  .about-img-stage { width: clamp(88px, 15vh, 134px); height: clamp(88px, 15vh, 134px); margin: 0 auto; }
   .about-portrait { border-radius: 50%; }
   .art-backdrop { display: none; }
   .about-right .label { margin-bottom: 0.5rem; }
